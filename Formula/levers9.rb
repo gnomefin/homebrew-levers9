@@ -3,14 +3,9 @@ class Levers9 < Formula
 
   desc "CLI and SDK for running functions, endpoints and GPU jobs on levers9"
   homepage "https://uselevers.com"
-  url "https://files.pythonhosted.org/packages/a6/00/43bb996d50d4fa1db093e12c30e38c3fde4a386479822496f906008caa2c/levers9-0.22.16.tar.gz"
-  sha256 "f539c290b34e033a59029fea43fcac92beb69a41db5907f3c9e9f15d69a8f377"
+  url "https://files.pythonhosted.org/packages/80/4c/19bccb37b7c643730ad086f6695194e193d487e7e9d0d65df3eef21d3f4e/levers9-0.22.17.tar.gz"
+  sha256 "505a3e5ede1733e25907857169663b3e89e947f868c11e48925fbfe4e4895628"
   license "AGPL-3.0-only"
-
-  bottle do
-    root_url "https://github.com/gnomefin/homebrew-levers9/releases/download/levers9-0.22.16"
-    sha256 cellar: :any, arm64_sequoia: "b6c71d41e3acfd63045474e47e54d131fd49ed43403bc06aa6c6d6681af6061c"
-  end
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
@@ -239,8 +234,8 @@ class Levers9 < Formula
   end
 
   resource "uvicorn" do
-    url "https://files.pythonhosted.org/packages/da/34/30e9280707135d2cfc589dfff3cb796bd07a3aeb1a3e415ba09dd89d7bb4/uvicorn-0.54.0.tar.gz"
-    sha256 "a2e33cbfaa0306f8e6b0c13e0cb89d7d7a2da3e62b90c66e18c33d9807b28620"
+    url "https://files.pythonhosted.org/packages/60/32/ed1b49f4eca183639f1048bc48494c8e24386c865dce1357cd108d5871ea/uvicorn-0.55.0.tar.gz"
+    sha256 "b65ae5f0f30cdcbc26a104b93d7d19723aa5f46fec3915a6c247d5795449331c"
   end
 
   resource "watchdog" do
