@@ -3,14 +3,9 @@ class Levers9 < Formula
 
   desc "CLI and SDK for running functions, endpoints and GPU jobs on levers9"
   homepage "https://uselevers.com"
-  url "https://files.pythonhosted.org/packages/f8/7f/7b3db652ad3e502e398c52779f44ff4f20bdb1291d3b6a4591dfc6aab7f5/levers9-0.24.0.tar.gz"
-  sha256 "7313b6f064079e07752354838b759eb016493b2ac645852c2e3d8dc104f384ac"
+  url "https://files.pythonhosted.org/packages/55/c4/e3123a1924dcfdbc4046ddccc0b0a4785708b93e31874213cc073af0d2ce/levers9-0.25.0.tar.gz"
+  sha256 "df0202f2ffe28bb3af269668efd52b9241c157e112e4b618b088e1b2cee958e8"
   license "AGPL-3.0-only"
-
-  bottle do
-    root_url "https://github.com/gnomefin/homebrew-levers9/releases/download/levers9-0.24.0"
-    sha256 cellar: :any, arm64_sequoia: "3d7d0b50fd323e32b843f70d1fcc00a9bd43a7a3bc7cd595e4c1ebbbb6d60f90"
-  end
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
