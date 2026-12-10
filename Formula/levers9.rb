@@ -3,14 +3,9 @@ class Levers9 < Formula
 
   desc "CLI and SDK for running functions, endpoints and GPU jobs on levers9"
   homepage "https://uselevers.com"
-  url "https://files.pythonhosted.org/packages/55/c4/e3123a1924dcfdbc4046ddccc0b0a4785708b93e31874213cc073af0d2ce/levers9-0.25.0.tar.gz"
-  sha256 "df0202f2ffe28bb3af269668efd52b9241c157e112e4b618b088e1b2cee958e8"
+  url "https://files.pythonhosted.org/packages/b3/b3/5b1b44632404ee97c2619648a00638286c40445eabc8bc46d00d8b08791b/levers9-0.26.0.tar.gz"
+  sha256 "98132e5d25966e15dd30ab1e38acd5f83f6dbfa5a6a4f52d249defb92617caae"
   license "AGPL-3.0-only"
-
-  bottle do
-    root_url "https://github.com/gnomefin/homebrew-levers9/releases/download/levers9-0.25.0"
-    sha256 cellar: :any, arm64_sequoia: "923813c7e1e9a3cd3e4beffbd387cf41416d1b65ccdcc6008a25101153a4eae7"
-  end
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
@@ -84,8 +79,8 @@ class Levers9 < Formula
   end
 
   resource "fastapi" do
-    url "https://files.pythonhosted.org/packages/f5/63/f2aeefc037d4057c2c8d81fe7f1062c62e62a33b3e04339a2b5f5e036e65/fastapi-0.166.0.tar.gz"
-    sha256 "187beb3fa5a749e0644fe90fd4b4cd9f0569e67dc04901b04da9a941a19c2db7"
+    url "https://files.pythonhosted.org/packages/49/30/9373e95567a79f52586378b4465414ff3bd0459345e96040df6ae83552f2/fastapi-0.167.0.tar.gz"
+    sha256 "824ab1a0aaed21e2bfea98c9e4b77e673d5d75a26e7e2d61c599319b822cd432"
   end
 
   resource "grpcio" do
