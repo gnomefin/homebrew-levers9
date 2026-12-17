@@ -3,14 +3,9 @@ class Levers9 < Formula
 
   desc "CLI and SDK for running functions, endpoints and GPU jobs on levers9"
   homepage "https://uselevers.com"
-  url "https://files.pythonhosted.org/packages/31/ea/e204e9f94011b9f87b3fac342a4fde451271fd0c65002adf4c5a5e5d445a/levers9-0.27.1.tar.gz"
-  sha256 "980e6070f550572d69b442d70a8912b8d1c2aa1b9082436cbabdc27e141b1d71"
+  url "https://files.pythonhosted.org/packages/2f/89/56a4b080275c725a1d056d2203fe4d56ab7d292a708401bbd16302bab745/levers9-0.28.0.tar.gz"
+  sha256 "f6a8e009a701e176f4d7f92c84e5b0e96ca31eef67f416329e0c249a5e829adf"
   license "AGPL-3.0-only"
-
-  bottle do
-    root_url "https://github.com/gnomefin/homebrew-levers9/releases/download/levers9-0.27.1"
-    sha256 cellar: :any, arm64_sequoia: "c42ac83cf034785bda543c9e32dd042d206b900b8e93df2de7904ab7633f3465"
-  end
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
@@ -129,8 +124,8 @@ class Levers9 < Formula
   end
 
   resource "markdown-it-py" do
-    url "https://files.pythonhosted.org/packages/16/fc/cee2c45553c9a9bf77d8b0c391560c556d7ed756b1f0bb35eb5d48db09ea/markdown_it_py-4.3.0.tar.gz"
-    sha256 "91a58fa5b72c71a40cf7177250fd767480d7a2bb3ac426ccfb76fb90305fdaaa"
+    url "https://files.pythonhosted.org/packages/d6/42/7307c420a8571c10f5a10ecc9f5cccbb433093f4ba69e03f32efb09e05e6/markdown_it_py-4.4.0.tar.gz"
+    sha256 "fd3818d620986c906b06e15cd8d2013a55fe58c948ce1fe6f2ebf926145a0503"
   end
 
   resource "mdurl" do
