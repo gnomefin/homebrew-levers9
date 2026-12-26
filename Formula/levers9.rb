@@ -7,6 +7,11 @@ class Levers9 < Formula
   sha256 "31f3a66f8c663eb819a56c9550c1d05e9ca9b840e7a8967950d361b3fe0c7d1b"
   license "AGPL-3.0-only"
 
+  bottle do
+    root_url "https://github.com/gnomefin/homebrew-levers9/releases/download/levers9-0.30.0"
+    sha256 cellar: :any, arm64_sequoia: "7bf820be46c3eb22be26792f24babda177e1b479b02b76caf4aa6a5136affb00"
+  end
+
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
   depends_on "openssl@3"
